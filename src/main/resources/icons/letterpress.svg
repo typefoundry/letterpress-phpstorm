@@ -1,6 +1,6 @@
-<!-- The mark of Letterpress, as in the preview (/_email): LP in white on its orange -->
+<!-- The mark of Letterpress, as in the preview (/_email): an e-mail put together from blocks -->
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <rect x="1" y="1" width="14" height="14" rx="3" fill="#E0620F"/>
-  <path d="M3.4 4.4h1.6v5.6h2.6v1.6H3.4z" fill="#FFFFFF"/>
-  <path d="M8.4 4.4h2.8a2.25 2.25 0 0 1 0 4.5H10v2.7H8.4zM10 5.9v1.5h1.2a.75 .75 0 0 0 0-1.5z" fill="#FFFFFF" fill-rule="evenodd"/>
+  <rect x="1" y="1" width="6" height="14" rx="1.5" fill="#E67A69"/>
+  <rect x="8" y="1" width="7" height="7" rx="1.5" fill="#A59BE6"/>
+  <rect x="8" y="9" width="7" height="6" rx="1.5" fill="#EFC868"/>
 </svg>
